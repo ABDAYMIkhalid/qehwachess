@@ -4,7 +4,7 @@ import { useAuth } from '@/context/AuthContext';
 import { Language, useLanguage } from '@/context/LanguageContext';
 import { Button } from '@/components/ui/Button';
 import { useTheme } from '@/context/ThemeContext';
-import { Menu, X, LayoutDashboard, Shield, Settings, LogOut, ChevronDown, Crown, MessageCircle, Sun, Moon } from 'lucide-react';
+import { Menu, X, LayoutDashboard, Shield, Settings, LogOut, ChevronDown, MessageCircle, Sun, Moon } from 'lucide-react';
 
 export function Navbar() {
   const { route, navigate } = useRouter();
@@ -76,7 +76,16 @@ export function Navbar() {
           {/* Logo */}
           <Link to={{ name: 'home' }} className="flex items-center gap-2 group">
             <div className="relative w-9 h-9 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-lg shadow-brand-500/20 group-hover:shadow-brand-500/40 transition-all">
-              <Crown className="w-5 h-5 text-on-dark" />
+              <svg viewBox="6 8 52 42" className="w-5 h-5" role="img" aria-label="Qehwa Chess logo">
+                <g fill="#fce5bd" stroke="#fce5bd" strokeWidth={2} strokeLinejoin="round">
+                  <path d="M13 47 L10 21 L20 30 L32 15 L44 30 L54 21 L51 47 Z" />
+                </g>
+                <g fill="#fce5bd">
+                  <circle cx="10" cy="18.5" r="2.3" />
+                  <circle cx="32" cy="12.5" r="2.6" />
+                  <circle cx="54" cy="18.5" r="2.3" />
+                </g>
+              </svg>
             </div>
             <div className="flex flex-col leading-none">
               <span className="text-base font-bold text-white tracking-tight">Qehwa Chess</span>
