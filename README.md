@@ -1,4 +1,4 @@
-# Qehwa Chess ♟️☕
+# Qhewa Chess ♟️☕
 
 **Organise real-life chess tournaments, clubs and meetups in Morocco — find your people, play over the board.**
 
