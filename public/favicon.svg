@@ -1,7 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Qehwa Chess">
-  <!-- P1 (Scope F): real favicon for Qehwa Chess. Dark green tile (brand-700)
-       with a light queen mark, matching the ♛/♞ motif used on the homepage. -->
+  <!-- Qehwa Chess logo, Dec 2026: drawn queen crown + coffee bean.
+       Replaces the old favicon, which was a ♛ text glyph — its look
+       depended on each device's fonts, so it rendered inconsistently
+       when the site was saved or installed. A drawn mark looks the
+       same everywhere. Tile keeps the brand green (#193a2f). -->
   <rect width="64" height="64" rx="14" fill="#193a2f"/>
   <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#5b8d72" stroke-opacity="0.45" stroke-width="1.5"/>
-  <text x="32" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#f2f3ee" text-anchor="middle">&#9819;</text>
+  <g fill="#fce5bd" stroke="#fce5bd" stroke-width="2" stroke-linejoin="round">
+    <path d="M13 47 L10 21 L20 30 L32 15 L44 30 L54 21 L51 47 Z"/>
+  </g>
+  <g fill="#fce5bd">
+    <circle cx="10" cy="18.5" r="2.3"/>
+    <circle cx="32" cy="12.5" r="2.6"/>
+    <circle cx="54" cy="18.5" r="2.3"/>
+  </g>
+  <g>
+    <ellipse cx="32" cy="53.5" rx="4.6" ry="3.1" fill="#c9a86a"/>
+    <path d="M29.5 51 Q32 53.5 34.5 56" fill="none" stroke="#193a2f" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
 </svg>
